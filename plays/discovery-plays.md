@@ -1,0 +1,49 @@
+# Zero-Dollar Discovery Plays & Gates
+
+Every discovery play in Foundry Sourcing Lab runs at `$0.00` against public pages or keyless public APIs, hides prospect names by default, and faces pre-registered kill criteria.
+
+---
+
+## Standard Gates (Applied to Every Play)
+
+1. **Population Gate (`>=40%`):** Before running any precision test, check 20 source items from the target channel. Continue only if at least `8/20` (`40%`) belong to the target role family. Invented after `Credit Line` validated its script cleanly while pulling `0/5` PMs because the underlying population was scientists.
+2. **Two-Key Check v2:**
+   - **Key A (Primary artifact):** Vendor story shows a `LEAD` or `OPERATOR` seat in-lane, a concrete system moved, and a first-person action verb.
+   - **Key B (Independent public echo):** Same name + same employer + in-lane seat dated `<=12` months on any non-vendor public source (team page, press release, trade press, conference/award page, job posting, or view-only public profile). No podcast appearance required.
+   - **Freshness:** Reliable story date `<=30` months, or Key B confirms the current seat.
+3. **Five-Prospect Verdict:** Run strictly on the first 5 passing prospects in deterministic index order (zero cherry-picking). `<=2/5` verified = **KILL**; `>=3/5` verified = **PROMOTE** to a 25-prospect run.
+
+---
+
+## Discovery Plays
+
+### 1. Credit Line (`KILLED` for PM/Ops · `ARCHIVED` for Scientist / Comp Bio)
+- **Hypothesis:** Find hands-on technical builders by mining the CRediT `"Project administration"` contributor role combined with technical build roles (`Software`, `Methodology`, `Data curation`, `Validation`, `Resources`, `Investigation`) while excluding PI roles (`Supervision`, `Funding acquisition`).
+- **Live `$0` Test Result:** Parsed 77 full papers across 25 biotech companies in 6 seconds via NCBI PMC XML.
+  - **PM/Ops precision:** `0/5` (`0%`) -> **KILLED**. On scientific papers, `"Project administration"` is held by lead research scientists and medical publication writers, not operating PMs.
+  - **Scientist bonus signal:** `2/5` (`40%`) genuine computational/synthetic biologists -> **ARCHIVED** for Scientist roles (using NCBI E-utilities batch XML instead of Europe PMC single-paper fetches).
+
+### 2. Integration Wake (`ARCHIVED` for Lab-Automation Builders)
+- **Hypothesis:** Find builders through public integration case studies, ops conference talks, and public lab-automation repositories.
+- **Status:** Archived for technical lab-automation hiring; talk/repo arms skew toward engineers and scientists rather than non-publishing PM/Ops leaders.
+
+### 3. Champion Ledger (`TESTING`)
+- **Hypothesis:** Operations and logistics software customer stories quote the exact customer-side operator who ran the rollout, along with the system changed and before/after metrics.
+- **Sprint #3 Live `$0` Micro-Test (ShipBob):**
+  - Target ops/logistics population: **5/5 (`100%`)**
+  - Strict v1 2-source verification: **2/5 (`40%`)** -> triggered **MUTATE ONCE** (missed on stale `>36m` stories and quiet mid-level builders who never appeared on podcasts).
+
+### 4. Champion Ledger · M1 "Freight Lane" (`TESTING` in Sprint #4)
+- **Single Allowed Mutation:** Upgraded `champion_ledger.py` (**Quote Harvester M1**) with newest-first sitemap parsing, page-date extraction (`--fresh-months 30`), a re-stamped date detector, automated `--lane logistics|pm` Population Gate scoring, and **Two-Key Check v2**.
+- **Live `$0` Population Gate Results (2026-12-11):**
+
+| Vendor | Lane | Target Share | Gate (`>=40%`) | Notes |
+| --- | --- | --- | --- | --- |
+| **Smartsheet** | PM | **9/20 (45%)** | **PASS** | Pages undated (`20/20`), so Key B proves freshness |
+| ShipBob | Logistics | 7/20 (35%) | FAIL (strict) | Real dates; strong operator titles printed visibly |
+| Flexport | Logistics | 3/9 (33%) | FAIL (strict) | Real dates; closest cross-border B2B match |
+| EasyPost | Logistics | 2/20 (10%) | FAIL | Dates re-stamped; mostly quotes founders/CEOs |
+| Shippo | Logistics | 2/20 (10%) | FAIL | Dates re-stamped; mostly quotes founders/CEOs |
+| Notion | PM | 1/12 (8%) | FAIL | Only 12 stories indexed; skews product/eng |
+| Airtable | PM | 0/20 (0%) | FAIL | Skews creative ops / post-production |
+| project44 / Zonos | Logistics | n/a | FAIL | JS-rendered or no story index at `$0` |
