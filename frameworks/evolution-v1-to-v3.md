@@ -7,6 +7,7 @@ How Foundry's clean-room evaluation stack evolved across three blind challenge p
 | **v1** | **First Light** | First principles (no prior examples) | Pack #1: Senior Project Manager | Introduced `LOCARD` residue triples (Object + Mechanism + Proof) and `WITNESS CHAIN` corroboration |
 | **v2** | **Sealed Leak** | Pack #1 miss audit (6 root causes logged) | Pack #2: Head of Logistics | Unified decision tree, typed residue tags (`CLASS`, `ORIGIN`, `SPAN`, `DOMAIN`, `AGE`), **Zero-Residue Floor**, **Anchor Rule**, **Flags Never Move Buckets** |
 | **v3** | **Wide Net** | Pack #2 cold miss audit (5 root causes logged) | Pack #3: Field Marketing Specialist | Separated role parameters into Step 0 **Role Card**; added **Intern = Craft**, **Dormant Builder Path**, **Must-Have Gate**, **Aged Tripwire**, **Savings Origin Test**, **Same-Bullet Mechanism**, and **Network Span** |
+| **v4** | **Two Gears** | Pack #3 cold miss audit (6 root causes logged) | Pack #4: Cross-Role Holdout (Field Marketing + Head of Logistics) | Added **System Mode** (`BUILT` vs `OPERATED` gear), **Operator Route** (broke `0%` cold TOP PICK wall at `100%` TOP precision), **Lane Ladder**, **Dormant Lane Path**, **Scale Anchor**, and **VERB** tag; hit `70%` exact and `100%` drop rejection cold |
 
 ## Meta-Lessons Learned Across Sprints
 

@@ -10,6 +10,7 @@ All metrics below come from blind, shuffled, full-text challenge packs (10 unsee
 | Sprint #2 | `LOCARD + WITNESS CHAIN v2` ("Sealed Leak") | Senior Project Manager | Replay (training fit) | — | Sealed zero-artifact leak | — | Added Zero-Residue Floor, Anchor Rule, typed tags, Flags Never Move Buckets |
 | Sprint #3 | `LOCARD + WITNESS CHAIN v2` ("Sealed Leak") | Head of Logistics | **Cold out-of-sample** | **5/6 (83.3%)** | **3/4 (75.0%)** | **5/10 (50%)** | 0/3 Strong Matches in TOP PICK; Foundry pre-registered 4 of its 5 misses before seeing grades |
 | Sprint #4 | `LOCARD + WITNESS CHAIN v3` ("Wide Net") | Field Marketing Specialist | **Cold out-of-sample** | **4/6 (66.7%)** | **4/4 (100%)** | **6/10 (60%)** | Frozen SHA-256 hash `cffa833a...`; 0/3 Strong Matches in TOP PICK; both pre-registered knife edges (`K1`, `K2`) missed as predicted, triggering v4 **Operator Route**; `K6` exposed dead non-tech `STRICT W3` floor |
+| Sprint #5 | `LOCARD + WITNESS CHAIN v4` ("Two Gears") | Cross-Role Holdout (5 Field Mktg + 5 Logistics) | **Cold out-of-sample** | **4/6 (66.7%)** (`4/4` full-text) | **4/4 (100%)** | **7/10 (70%)** | Frozen SHA-256 hash `cf66cb59...`; broke `0%` cold TOP wall (`1/4` Strong in TOP, `1/1` TOP precision via **Operator Route**); Foundry predicted `7/10` exact, `100%` drop rejection, and all 3 exact miss IDs (`C02`, `C06`, `C09`) before grading |
 
 ## Live `$0` Discovery Scorecard
 
@@ -19,6 +20,15 @@ All metrics below come from blind, shuffled, full-text challenge packs (10 unsee
 | Sprint #3 | `Champion Ledger` (ShipBob) | Head of Logistics | **5/5 (100%)** | 2/5 (40%) | **MUTATE ONCE** (stale dates + podcast-only Source B) |
 | Sprint #4 | `Champion Ledger · M1` ("Freight Lane") | Head of Logistics | **5/5 (100%)** | **0/5 (0%)** | **KILLED** (`$0` Key B wall + 80% non-US skew on Flexport/ShipBob) |
 | Sprint #4 | `Champion Ledger · Smartsheet PM` | Senior PM | **5/5 (100%)** | **0/5 (0%)** | **KILLED** (`20/20` undated pages + `$0` Key B wall) |
+| Sprint #5 | `Docket Trail` / `Roll Call` / State Rosters | Head of Logistics | `0/20` · `3/20` (3-key gate) | *Not built (killed at gate)* | **KILLED AT GATE** (zero wasted code; federal records split titles from US cities) |
+
+## Anonymized Self-Correction Log (Pack #4 Cold Misses -> v5 Targets)
+
+| Case | Cold Call vs Truth | Root Cause | v5 Patch Target |
+| --- | --- | --- | --- |
+| C02 (`K2`) | PASS vs Strong Match | Thin startup promotion missed: Role Card excluded `"field marketing"` from `Lane Ladder`, `<3m` check hit an internal promotion seat, and authored first-person posts were ignored | Same-employer promotion tenure fix + authored-post corroboration + guarded lane-title handling |
+| C06 (`K4`) | PASS vs Strong Match | Thin 5x-promoted startup director missed because `Lane Ladder` is locked off in `BUILT` gear (`STRICT W3` dead for non-tech ops); thin 3PL control `C08` cleanly rejected | Guarded non-technical **Lane Ladder** in `BUILT` gear (`C06` rescued, `C08` still blocked) |
+| C09 (`K6`) | DIG vs Strong Match | Surfaced in `DIG`, blocked from `TOP PICK` because `Same-Bullet Mechanism` split same-seat Proof, routing, and multi-country nodes across separate bullets | Guarded **same-seat system merge** in `BUILT` gear |
 
 ## Anonymized Self-Correction Log (Pack #3 Cold Misses -> v4 Targets)
 

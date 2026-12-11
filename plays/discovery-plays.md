@@ -50,3 +50,11 @@ Every discovery play in Foundry Sourcing Lab runs at `$0.00` against public page
 | Notion | PM | 1/12 (8%) | FAIL | Only 12 stories indexed; skews product/eng |
 | Airtable | PM | 0/20 (0%) | FAIL | Skews creative ops / post-production |
 | project44 / Zonos | Logistics | n/a | FAIL | JS-rendered or no story index at `$0` |
+
+### 5. Docket Trail & Roll Call (`KILLED AT GATE` in Sprint #5, Zero Wasted Code)
+- **Upgraded 3-Key Population Gate (`>=8/20`):** Every candidate item must natively carry (1) target role family, (2) explicit US city/state, and (3) a real native date before any scraper or 5-prospect test is built.
+- **Sprint #5 Live Gate Audit (`$0.00`):**
+  - **Docket Trail** (federal regulatory comment dockets): `0/20` US city/state (`9/20` anonymous; API strips org/location) -> **KILLED AT GATE.**
+  - **Roll Call** (federal shipper-advisory meeting transcripts): `11/20` (`55%`) in-lane and dated, but only `3/20` (`15%`) stated a US city/state -> **GATE FAIL (NOT BUILT).**
+  - **State freight advisory rosters:** dominated by public agencies, associations, and carriers -> **KILLED AT GATE.**
+- **Lesson for Sprint #6:** Federal/state regulatory sources split titles from cities. Next `$0` sweep targets native single-item public sources carrying Name + Title/Role + US City/State + Date together.
