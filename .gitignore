@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local private lab artifacts (never commit)
+*answer-key*
+*grading*
+*verdict*
+*blind*.md
+*.jsonl
+*.tsv
+.env
+.DS_Store
