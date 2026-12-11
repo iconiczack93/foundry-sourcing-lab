@@ -2,7 +2,7 @@
 
 This is the single list of everything Foundry has built, with one memorable name each. Every ship or update in Sourcing Lab opens with the name and version, for example: **Shipped: LOCARD v3 "Wide Net"**.
 
-Last updated: 2026-12-11 (Sprint #6 shipped)
+Last updated: 2026-12-11 (Sprint #7 shipped)
 
 ## How names work
 - **Evaluation frameworks** are written as `NAME vN "codename"`. The name stays fixed; each version gets a new codename.
@@ -21,7 +21,8 @@ Last updated: 2026-12-11 (Sprint #6 shipped)
 | LOCARD v2 + WITNESS CHAIN v2 **"Sealed Leak"** | Sprint #2. A single decision tree that sealed the C04 zero-artifact leak. Pack #2 (cold): 5/10 exact buckets. | Superseded |
 | LOCARD v3 + WITNESS CHAIN v3 **"Wide Net"** | Sprint #4. Adds a Role Card step plus six named rules for the Pack #2 misses. Frozen before Pack #3 (hash `cffa833a…`). Pack #3 cold: 6/10 exact (drop rejection 4/4, Strong in TOP 0/3). | Superseded |
 | LOCARD v4 + WITNESS CHAIN v4 **"Two Gears"** | Sprint #5. Adds System Mode (BUILT or OPERATED gear), the Operator Route, the Lane Ladder and the Dormant Lane Path. Frozen before Pack #4 (hash `cf66cb59…`). Pack #4 graded: **7/10 exact**, drop rejection 4/4 (100%), TOP precision 1/1 (100%), Strong in TOP 1/4. | Superseded |
-| LOCARD v5 + WITNESS CHAIN v5 **"Loose Threads"** | Sprint #6. Ties split evidence together along named seams: Seat Stitch, Must-Have Ladder, Tenure Carry, Field Title Gate, Own-Voice Witness, Post Lift. Frozen before Pack #5 (hash `57f14ad0…`). Training replay Pack #4 = 9/10. Pack #5 cold: 2 TOP / 3 DIG / 5 PASS, bet 6/10, awaiting grade. | LIVE |
+| LOCARD v5 + WITNESS CHAIN v5 **"Loose Threads"** | Sprint #6. Ties split evidence together along named seams: Seat Stitch, Must-Have Ladder, Tenure Carry, Field Title Gate, Own-Voice Witness, Post Lift. Frozen before Pack #5 (hash `57f14ad0…`). Pack #5 graded: **6/10 exact** (bet 6/10), drop rejection 4/4 (12/12 across Packs #3-#5), recall 5/6 (83.3%), TOP precision 1/2, Strong in TOP 1/4 (BUILT 0/2). | Superseded |
+| LOCARD v6 + WITNESS CHAIN v6 **"Load Bearing"** | Sprint #7. Asks which single piece of evidence carries each verdict: Last-Seat Lock, Tri-System Proof, Rung Echo, Named Show Count, plus two Role Card fields. Frozen before Pack #6 (hash `f7ea6413…`, 2026-12-11 14:55 UTC). Training replay: Pack #5 = 9/10, Packs #1-#4 unchanged, 0 drop regressions. Pack #6 cold: see sprint-07 report, awaiting grade. | LIVE |
 
 ### Named rules inside the frameworks
 | Rule | What it checks | Since |
@@ -55,6 +56,11 @@ Last updated: 2026-12-11 (Sprint #6 shipped)
 | **Own-Voice Witness** | Only "shared this"/"posted this" posts dated inside the lane seat and carrying a counted physical-event fact count as a witness; likes, reposts, comments and hiring posts never do. Never originates an item. | v5 |
 | **Post Lift** | OPERATED gear: Lane Ladder + ≥2 Own-Voice posts with counted quantities showing SPAN ≥4 + no tripwire → TOP + SCALE PROBE + THIN-PROFILE PROBE. Pre-registered as the rule most at risk of overfitting. | v5 |
 | **Must-have title nouns / Excluded title qualifiers** | Two new Role Card fields that feed the Ladder and the Field Title Gate. | v5 |
+| **Last-Seat Lock** | Operator Route only: the qualifying item must sit in employer chapter 1 or 2 (chapter 3+ only if every newer chapter is commercial and in-lane); no ≥12-month non-commercial or out-of-lane pivot after it; nonprofit / fundraising / campus events never qualify. Fails → DIG (fixes Pack #5 C05). | v6 |
+| **Tri-System Proof** | BUILT gear, inside Seat Stitch: ≥3 DONE-tense BUILD-verb items at one employer, each a different physical subsystem family, with ≥1 hard SLA or regulated regime (customs, hazmat, DG, cold chain) = Proof substitute. DUTY, HELPER, INHERITED and NEUTRAL software/planning never count. Adds OPS PROOF PROBE (fixes Pack #5 C07). | v6 |
+| **Rung Echo** | Must-Have Ladder: a generic lane top title passes the must-have check when LIVE rungs at the same employer name ≥2 must-have mechanism groups, ≥1 of them regulated border (customs, tariff, import/export compliance). Never TOP (fixes Pack #5 C10). | v6 |
+| **Named Show Count** | Reading fix: ≥2 distinct named physical shows on one item = Scale Anchor (the v4 clause, applied as written); paragraph seats split into one item per distinct claim sentence (fixes Pack #5 C03). | v6 |
+| **Physical subsystem families / Must-have mechanism groups** | Two new Role Card fields that feed Tri-System Proof and Rung Echo. EMPTY for software or process targets, so neither rule can fire there. | v6 |
 
 ## 2. Discovery plays (finding people)
 
@@ -70,7 +76,9 @@ Last updated: 2026-12-11 (Sprint #6 shipped)
 | **Eventbrite Organizers** | Field-marketing people as organizers of public trade-show listings. | **GATE FAIL, not built** (Sprint #6): city + date 20/20, titled person 0/20 |
 | **Moves Column** | Logistics leaders from business-journal and trade-press people-moves notices. | **GATE FAIL / BLOCKED** (Sprint #6): business journals bot-walled at $0; trade-press roundups ≤4/20 with US location, dates stale (2008/2019) |
 | **Speaker Roster** | Logistics leaders from 2026 freight / delivery conference speaker pages. | **GATE FAIL, not built** (Sprint #6): in-family title 6/20, US location 0/20, per-item date 0/20 |
-| **Dateline Wire** | Personnel-announcement press releases: native "CITY, State, Date" dateline + name + new title on one item. | RESERVED (Sprint #6): feed reachable at $0, 6/20 with a US dateline before any role filter; first gate test next sprint |
+| **Dateline Wire** | Personnel-announcement press releases: native "CITY, State, Date" dateline + name + new title on one item. | **GATE FAIL, not built** (Sprint #7): US dateline 15/20, date 20/20, in-family role 1/20 strict (4/20 loose); 13 of 18 named people board / C-suite / EVP; family filter matched 23 of 798 releases |
+
+**$0 single-item discovery ceiling (Sprint #7): 10/10 failures** for mid-level US non-engineering roles (Credit Line PM/Ops, Champion Ledger, Freight Lane, Docket Trail, Roll Call, Luma Hosts, Eventbrite Organizers, Moves Column, Speaker Roster, Dateline Wire). The only $0 plays that ever scored were technical (Credit Line Scientist 2/5, Integration Wake). Sprint #8 proposal: Option B, native-artifact discovery for technical builders (patents, PMC, GitHub).
 
 ## 3. Gates and checks (used by every play)
 
