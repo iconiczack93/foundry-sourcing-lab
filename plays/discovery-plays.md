@@ -27,14 +27,17 @@ Every discovery play in Foundry Sourcing Lab runs at `$0.00` against public page
 - **Hypothesis:** Find builders through public integration case studies, ops conference talks, and public lab-automation repositories.
 - **Status:** Archived for technical lab-automation hiring; talk/repo arms skew toward engineers and scientists rather than non-publishing PM/Ops leaders.
 
-### 3. Champion Ledger (`TESTING`)
+### 3. Champion Ledger (`KILLED` at `$0`)
 - **Hypothesis:** Operations and logistics software customer stories quote the exact customer-side operator who ran the rollout, along with the system changed and before/after metrics.
 - **Sprint #3 Live `$0` Micro-Test (ShipBob):**
   - Target ops/logistics population: **5/5 (`100%`)**
   - Strict v1 2-source verification: **2/5 (`40%`)** -> triggered **MUTATE ONCE** (missed on stale `>36m` stories and quiet mid-level builders who never appeared on podcasts).
 
-### 4. Champion Ledger · M1 "Freight Lane" (`TESTING` in Sprint #4)
+### 4. Champion Ledger · M1 "Freight Lane" + Smartsheet PM (`KILLED` in Sprint #4)
 - **Single Allowed Mutation:** Upgraded `champion_ledger.py` (**Quote Harvester M1**) with newest-first sitemap parsing, page-date extraction (`--fresh-months 30`), a re-stamped date detector, automated `--lane logistics|pm` Population Gate scoring, and **Two-Key Check v2**.
+- **Sprint #4 Live `$0` Five-Prospect Verdicts:**
+  - **Logistics (`Freight Lane`, Flexport + ShipBob):** `5/5` (`100%`) target family, **0/5 (`0%`) strict `Two-Key Check v2`** -> **KILLED.** Two structural blockers: mid-market ops leaders rarely have non-LinkedIn public press/team pages (`$0` Key B wall), and Flexport + ShipBob skewed **80% non-US (`4/5`)** for a US search.
+  - **Senior PM (`Smartsheet`):** `5/5` (`100%`) target family, **0/5 (`0%`) strict `Two-Key Check v2`** -> **KILLED.** All `20/20` stories are undated and hit the same `$0` Key B wall.
 - **Live `$0` Population Gate Results (2026-12-11):**
 
 | Vendor | Lane | Target Share | Gate (`>=40%`) | Notes |
