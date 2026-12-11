@@ -58,3 +58,12 @@ Every discovery play in Foundry Sourcing Lab runs at `$0.00` against public page
   - **Roll Call** (federal shipper-advisory meeting transcripts): `11/20` (`55%`) in-lane and dated, but only `3/20` (`15%`) stated a US city/state -> **GATE FAIL (NOT BUILT).**
   - **State freight advisory rosters:** dominated by public agencies, associations, and carriers -> **KILLED AT GATE.**
 - **Lesson for Sprint #6:** Federal/state regulatory sources split titles from cities. Next `$0` sweep targets native single-item public sources carrying Name + Title/Role + US City/State + Date together.
+
+### 6. Single-Item Public Sweep (`Luma Hosts`, `Eventbrite Organizers`, `Moves Column`, `Speaker Roster` — `KILLED AT GATE` in Sprint #6)
+- **Live 3-Key Population Gate Results (`$0.00`, zero wasted code):**
+  - **Luma Hosts:** City + Date `20/20`, in-family host title `1/20` -> **GATE FAIL.**
+  - **Eventbrite Organizers:** City + Date `20/20`, titled person `0/20` -> **GATE FAIL.**
+  - **Moves Column (business journals & trade-press roundups):** Business journals bot-walled (`HTTP 403`); trade-press roundups `<=4/20` US location with stale dates (`2008`/`2019`) -> **GATE FAIL / BLOCKED.**
+  - **Speaker Roster (freight/delivery conference pages):** In-family title `6/20`, US location `0/20`, per-item date `0/20` -> **GATE FAIL.**
+- **Empirical Pattern (9 consecutive `$0` sources):** Event platforms carry City + Date without Job Title; people directories carry Name + Title without US City + Per-Item Date.
+- **Next Candidate (`Dateline Wire`, `RESERVED` for Sprint #7):** Personnel-announcement press releases natively carrying `CITY, State, Date` + Name + New Title on one public item (`HTTP 200`, `6/20` US datelines pre-filter). If `Dateline Wire` also fails `<8/20` (or fails on title-level / company-size skew), that establishes `10/10` empirical proof to pivot `$0` discovery R&D to two-hop public joins or technical/research builder artifacts.

@@ -11,6 +11,7 @@ All metrics below come from blind, shuffled, full-text challenge packs (10 unsee
 | Sprint #3 | `LOCARD + WITNESS CHAIN v2` ("Sealed Leak") | Head of Logistics | **Cold out-of-sample** | **5/6 (83.3%)** | **3/4 (75.0%)** | **5/10 (50%)** | 0/3 Strong Matches in TOP PICK; Foundry pre-registered 4 of its 5 misses before seeing grades |
 | Sprint #4 | `LOCARD + WITNESS CHAIN v3` ("Wide Net") | Field Marketing Specialist | **Cold out-of-sample** | **4/6 (66.7%)** | **4/4 (100%)** | **6/10 (60%)** | Frozen SHA-256 hash `cffa833a...`; 0/3 Strong Matches in TOP PICK; both pre-registered knife edges (`K1`, `K2`) missed as predicted, triggering v4 **Operator Route**; `K6` exposed dead non-tech `STRICT W3` floor |
 | Sprint #5 | `LOCARD + WITNESS CHAIN v4` ("Two Gears") | Cross-Role Holdout (5 Field Mktg + 5 Logistics) | **Cold out-of-sample** | **4/6 (66.7%)** (`4/4` full-text) | **4/4 (100%)** | **7/10 (70%)** | Frozen SHA-256 hash `cf66cb59...`; broke `0%` cold TOP wall (`1/4` Strong in TOP, `1/1` TOP precision via **Operator Route**); Foundry predicted `7/10` exact, `100%` drop rejection, and all 3 exact miss IDs (`C02`, `C06`, `C09`) before grading |
+| Sprint #6 | `LOCARD + WITNESS CHAIN v5` ("Loose Threads") | Cross-Role Holdout (5 Field Mktg + 5 Logistics) | **Cold out-of-sample** | **5/6 (83.3%)** | **4/4 (100%)** | **6/10 (60%)** | Frozen SHA-256 hash `57f14ad0...`; extended cold Drop Rejection streak to **12/12 (100%)** and cleared `80%` recall target; matched `6/10` bet; first cold TOP overcall (`C05`, `1/2` TOP precision); v5's 6 new rules moved 0 buckets |
 
 ## Live `$0` Discovery Scorecard
 
@@ -21,6 +22,16 @@ All metrics below come from blind, shuffled, full-text challenge packs (10 unsee
 | Sprint #4 | `Champion Ledger · M1` ("Freight Lane") | Head of Logistics | **5/5 (100%)** | **0/5 (0%)** | **KILLED** (`$0` Key B wall + 80% non-US skew on Flexport/ShipBob) |
 | Sprint #4 | `Champion Ledger · Smartsheet PM` | Senior PM | **5/5 (100%)** | **0/5 (0%)** | **KILLED** (`20/20` undated pages + `$0` Key B wall) |
 | Sprint #5 | `Docket Trail` / `Roll Call` / State Rosters | Head of Logistics | `0/20` · `3/20` (3-key gate) | *Not built (killed at gate)* | **KILLED AT GATE** (zero wasted code; federal records split titles from US cities) |
+| Sprint #6 | `Luma` / `Eventbrite` / `Moves Column` / `Speaker Roster` | Field Mktg / Logistics | `0/20` to `4/20` (3-key gate) | *Not built (killed at gate)* | **KILLED AT GATE** (zero wasted code; 9/9 single-item sources split city/date from title; `Dateline Wire` reserved for Sprint #7) |
+
+## Anonymized Self-Correction Log (Pack #5 Cold Misses -> v6 Targets)
+
+| Case | Cold Call vs Truth | Root Cause | v6 Patch Target |
+| --- | --- | --- | --- |
+| C05 (`K4`) | TOP vs Borderline | 3-year-old generalist seat + nonprofit 5k cleared `Operator Route` without recency/commercial check | **Operator Route** recency & commercial-lane guard |
+| C07 (`K2`) | DIG vs Strong Match | `Seat Stitch` required a counted `$`/`%` delta despite 4 distinct startup physical systems + hard SLA/regulatory proof | **Multi-System Operational Proof** substitute in `Seat Stitch` |
+| C10 (`K1`) | PASS vs Strong Match | 4x-promoted Logistics Director missed `Must-Have Ladder` because top 2 rungs were title-only while lower rungs named international/customs mechanisms | Same-employer lower-rung must-have mechanism pass in `Must-Have Ladder` |
+| C03 (`K3`) | DIG vs Strong Match | Named flagship shows lacked numeral count; blind profile had no Social section; calibration flipped Drop vs Strong | Log direction-flip lesson; test `Own-Voice Witness` / `Post Lift` on authored-post holdouts |
 
 ## Anonymized Self-Correction Log (Pack #4 Cold Misses -> v5 Targets)
 

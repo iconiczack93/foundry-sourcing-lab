@@ -2,7 +2,7 @@
 
 This is the single list of everything Foundry has built, with one memorable name each. Every ship or update in Sourcing Lab opens with the name and version, for example: **Shipped: LOCARD v3 "Wide Net"**.
 
-Last updated: 2026-12-11 (Sprint #5 shipped)
+Last updated: 2026-12-11 (Sprint #6 shipped)
 
 ## How names work
 - **Evaluation frameworks** are written as `NAME vN "codename"`. The name stays fixed; each version gets a new codename.
@@ -20,7 +20,8 @@ Last updated: 2026-12-11 (Sprint #5 shipped)
 | LOCARD v1 + WITNESS CHAIN v1 **"First Light"** | Sprint #1 originals. Pack #1: recall 8/8, TOP precision 3/3. | Superseded |
 | LOCARD v2 + WITNESS CHAIN v2 **"Sealed Leak"** | Sprint #2. A single decision tree that sealed the C04 zero-artifact leak. Pack #2 (cold): 5/10 exact buckets. | Superseded |
 | LOCARD v3 + WITNESS CHAIN v3 **"Wide Net"** | Sprint #4. Adds a Role Card step plus six named rules for the Pack #2 misses. Frozen before Pack #3 (hash `cffa833a…`). Pack #3 cold: 6/10 exact (drop rejection 4/4, Strong in TOP 0/3). | Superseded |
-| LOCARD v4 + WITNESS CHAIN v4 **"Two Gears"** | Sprint #5. Adds System Mode (BUILT or OPERATED gear), the Operator Route, the Lane Ladder and the Dormant Lane Path. Frozen before Pack #4 (hash `cf66cb59…`). Pack #4 cold: 1 TOP / 3 DIG / 6 PASS, bet 7/10, awaiting grade. | LIVE |
+| LOCARD v4 + WITNESS CHAIN v4 **"Two Gears"** | Sprint #5. Adds System Mode (BUILT or OPERATED gear), the Operator Route, the Lane Ladder and the Dormant Lane Path. Frozen before Pack #4 (hash `cf66cb59…`). Pack #4 graded: **7/10 exact**, drop rejection 4/4 (100%), TOP precision 1/1 (100%), Strong in TOP 1/4. | Superseded |
+| LOCARD v5 + WITNESS CHAIN v5 **"Loose Threads"** | Sprint #6. Ties split evidence together along named seams: Seat Stitch, Must-Have Ladder, Tenure Carry, Field Title Gate, Own-Voice Witness, Post Lift. Frozen before Pack #5 (hash `57f14ad0…`). Training replay Pack #4 = 9/10. Pack #5 cold: 2 TOP / 3 DIG / 5 PASS, bet 6/10, awaiting grade. | LIVE |
 
 ### Named rules inside the frameworks
 | Rule | What it checks | Since |
@@ -47,6 +48,13 @@ Last updated: 2026-12-11 (Sprint #5 shipped)
 | **Scale Anchor** | A counted quantity of the operated system on the same item (shows per year, attendees, budget, team size, volume, nodes). Replaces Proof on the Operator Route. | v4 |
 | **VERB tag** | Every item is tagged BUILD, OWNER or HELPER. HELPER items are always COMPONENT. | v4 |
 | **Substrate** | Role Card field for the employer shape the brief asks for (startup or lean → ≤1,000 employees). UNSET if the brief says nothing. | v4 |
+| **Seat Stitch** | BUILT gear: DONE-tense bullets at one employer (promotions allowed) can merge into one item if one is a BUILD anchor on a physical target system, all name the same system family, and a counted Proof passes the Savings Origin Test. Adds STITCH PROBE (fixes Pack #4 C09; keeps duty lists out). | v5 |
+| **Must-Have Ladder** | BUILT-gear non-technical Zero-Residue Floor: ≥2 sequential promotions at a Substrate, ≥+10% growth, non-3PL product company, top rung LIVE and titled with a must-have noun (import, export, customs, international, cross-border, trade compliance; never "global"), no excluded rung → DIG (Low). Never TOP (fixes Pack #4 C06). | v5 |
+| **Tenure Carry** | The new-role tripwire reads employer tenure: fires if <3 months at the employer, or seat <3 months AND employer <6 months (fixes Pack #4 C02). | v5 |
+| **Field Title Gate** | "Field" + "marketing" counts as a lane title only at a Substrate employer, with no excluded qualifier, and with physical-event corroboration. The qualifier list (digital, demand gen, ops, HR, recruiting, internal…) applies to every lane title. | v5 |
+| **Own-Voice Witness** | Only "shared this"/"posted this" posts dated inside the lane seat and carrying a counted physical-event fact count as a witness; likes, reposts, comments and hiring posts never do. Never originates an item. | v5 |
+| **Post Lift** | OPERATED gear: Lane Ladder + ≥2 Own-Voice posts with counted quantities showing SPAN ≥4 + no tripwire → TOP + SCALE PROBE + THIN-PROFILE PROBE. Pre-registered as the rule most at risk of overfitting. | v5 |
+| **Must-have title nouns / Excluded title qualifiers** | Two new Role Card fields that feed the Ladder and the Field Title Gate. | v5 |
 
 ## 2. Discovery plays (finding people)
 
@@ -58,6 +66,11 @@ Last updated: 2026-12-11 (Sprint #5 shipped)
 | Champion Ledger · M1 **"Freight Lane"** | The single allowed mutation: logistics vendor stories, 30-month freshness, Two-Key Check v2. | **KILLED at $0** (0/5 Two-Key Check v2) |
 | **Docket Trail** | Find logistics leaders through signed public comments on federal regulatory dockets. | **KILLED at the gate** (Sprint #5): the public API hides organization and location; 9/20 anonymous |
 | **Roll Call** | Find logistics leaders through self-introductions in public federal advisory-committee meeting transcripts. | **GATE FAIL, not built** (Sprint #5): 11/20 in family and dated, only 3/20 with a US city/state on the item |
+| **Luma Hosts** | Field-marketing people as hosts of public city event calendars. | **GATE FAIL, not built** (Sprint #6): city + date 20/20, in-family host title 1/20 |
+| **Eventbrite Organizers** | Field-marketing people as organizers of public trade-show listings. | **GATE FAIL, not built** (Sprint #6): city + date 20/20, titled person 0/20 |
+| **Moves Column** | Logistics leaders from business-journal and trade-press people-moves notices. | **GATE FAIL / BLOCKED** (Sprint #6): business journals bot-walled at $0; trade-press roundups ≤4/20 with US location, dates stale (2008/2019) |
+| **Speaker Roster** | Logistics leaders from 2026 freight / delivery conference speaker pages. | **GATE FAIL, not built** (Sprint #6): in-family title 6/20, US location 0/20, per-item date 0/20 |
+| **Dateline Wire** | Personnel-announcement press releases: native "CITY, State, Date" dateline + name + new title on one item. | RESERVED (Sprint #6): feed reachable at $0, 6/20 with a US dateline before any role filter; first gate test next sprint |
 
 ## 3. Gates and checks (used by every play)
 
