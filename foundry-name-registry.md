@@ -2,7 +2,7 @@
 
 This is the single list of everything Foundry has built, with one memorable name each. Every ship or update in Sourcing Lab opens with the name and version, for example: **Shipped: LOCARD v3 "Wide Net"**.
 
-Last updated: 2026-12-11 (Sprint #7 shipped)
+Updated December 13, 2026 · Offline experiments
 
 ## How names work
 - **Evaluation frameworks** are written as `NAME vN "codename"`. The name stays fixed; each version gets a new codename.
@@ -98,3 +98,15 @@ Last updated: 2026-12-11 (Sprint #7 shipped)
 | **Signature Sieve** | `signature_filter.py` | Keeps Project-administration authors who have a build role and are not a PI. | ARCHIVED |
 | **Bridge Check** | `bridge_check.py` | Checks persistence and cross-field reach for one ORCID (OpenAlex + ORCID). | ARCHIVED |
 | **Quote Harvester M1** | `champion_ledger.py` | Sitemap or index input (newest first), page dates, a 30-month fresh window, a stamped-date detector, lane TARGET tagging, an automatic Population Gate share, inline quotes. Names hidden by default. | ARCHIVED with Champion Ledger |
+
+## 5. Offline experiments and checks
+
+| Name | Source | Question |
+|---|---|---|
+| Proof Run v1 “Offline Replay” | [Run all checks](experiments/README.md) | Can the published code reproduce the fictional experiments from scratch? |
+| Forge v1 “Proof Before Change” | [Forge Review](skills/forge-review/SKILL.md) | Did the new rule lose earlier successes despite a better total? |
+| Switchyard v1 “Who Did the Work?” | [Solver](experiments/switchyard/switchyard.py) | Which crew assignments fit the records? |
+| Fourth Crew and Loose Slip v1 | [Roster](experiments/switchyard/boundary.py) and [copies](experiments/switchyard/loose_slip.py) | What breaks when a crew is missing or one account appears twice? |
+| Switchyard v2 “On Site” | [Decision rule](experiments/on_site/onsite.py) | Which duties actually prevent someone from doing the work? |
+| Exact Part and First Bet v1 | [Evidence checks](experiments/second_lives/credit.py) | Do the actor, task and stage match, and did a commitment precede the result? |
+| Second Lives v1 “One Missing Line” | [Simulation](experiments/second_lives/world/whole.py) | How often can a reused ticket credit the wrong job? |

@@ -2,6 +2,16 @@
 
 A clean-room recruiting R&D lab where one AI agent (**Helm**, Lab Manager & Blind Grader) stress-tests a second isolated AI agent (**Foundry**, Clean-Room Researcher) to invent, freeze, and validate recruiting evaluation frameworks and `$0` candidate discovery tools from first principles.
 
+## Reproduce an evidence check
+
+Run [Proof Run](experiments/README.md) offline with Python and the standard library. It generates fictional work orders in a temporary folder and checks how often missing evidence changes who gets credit.
+
+```sh
+python3 -IB experiments/replay.py
+```
+
+For a standalone comparison of two sets of predictions, see [Forge Review](skills/forge-review/SKILL.md).
+
 ## How the Clean-Room Protocol Works
 
 1. **Zero leakage:** Foundry never sees existing internal rubrics, candidate names, ATS records, or answer keys.
