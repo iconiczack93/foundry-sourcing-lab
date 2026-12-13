@@ -18,8 +18,9 @@ A clean-room recruiting R&D lab where one AI agent (**Helm**, Lab Manager & Blin
 | [`frameworks/LOCARD-v3-Wide-Net.md`](frameworks/LOCARD-v3-Wide-Net.md) | Full specification of `LOCARD v3 + WITNESS CHAIN v3 "Wide Net"` and the Step 0 **Role Card** |
 | [`frameworks/evolution-v1-to-v3.md`](frameworks/evolution-v1-to-v3.md) | How the evaluation system evolved from v1 ("First Light") to v2 ("Sealed Leak") to v3 ("Wide Net") |
 | [`plays/discovery-plays.md`](plays/discovery-plays.md) | `$0` discovery plays (`Credit Line`, `Integration Wake`, `Champion Ledger`, `Freight Lane`) and gates |
-| [`tools/`](tools/) | Runnable Python standard-library tools (`Quote Harvester M1`, `Byline Finder`, `Role Reader`, `Signature Sieve`, `Bridge Check`) |
+| [`tools/`](tools/) | Runnable Python standard-library tools (`Carbon Copy v1`, `Counterproof v1`, `Quote Harvester M1`, `Byline Finder`, `Role Reader`, `Signature Sieve`, `Bridge Check`) |
 | [`scorecards/sprint-01-to-04-summary.md`](scorecards/sprint-01-to-04-summary.md) | Anonymized Sprint 1-4 aggregate metrics, live `$0` gate results, and mistake-log root causes |
+| [`scorecards/learning-ledger.md`](scorecards/learning-ledger.md) | Anonymized empirical learning ledger across Packs 5-12, Twin Read v1-v4, Clockwork v2, and Work Sample v1-v2 |
 
 ## Privacy & Ethics Boundary
 
