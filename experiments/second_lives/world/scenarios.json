@@ -1,0 +1,15 @@
+{
+ "file":["Full file","Ordinary work records, including a direct record for the project."],
+ "cut":["Missing main record","Remove the primary record with every copy. Some cases have a second witness."],
+ "gloss":["Résumé polish","Give a support role sweeping language and a delivery role almost no text. Keep the operating records."],
+ "thin":["Sparse file","Keep a short summary and surrounding evidence. Remove all deployment records."],
+ "parts":["Split records","Separate an entry from its index. A different issuer also uses the same number."],
+ "clash":["Two tickets","The same issuer uses a number twice. Keep both index entries."],
+ "hole":["One missing line","The second job loses its index entry. Its receipt survives and can attach to the wrong job."],
+ "false":["False direct report","Add one made-up, direct-looking statement against the underlying fact."],
+ "copies":["Repeated false report","Repeat that same fabricated statement in six more places."],
+ "alone":["Only a false report","Remove every genuine operating record. Keep the fabricated account."],
+ "outcome":["Outcome reversed","Turn a favorable ending into a failure or vice versa. Keep the task, actor and records."],
+ "layout":["Appearance changes","Reverse the file order and give the employer a prize. Keep the facts fixed."],
+ "phase":["Earlier phase","The first record documents only a pilot, while any second witness remains."]
+}
