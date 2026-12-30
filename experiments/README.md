@@ -43,3 +43,9 @@ python3 -IB skills/forge-review/scripts/forge.py bounds 18 8 5 7 5 5
 ```
 
 The bounds example allows zero or one lost hit even though total hits increased from five to seven. Individual paired observations are needed to tell which happened.
+
+**Corroborator v6 "Errata" & v7 "Proof Desk"** ([`proof_desk/`](proof_desk/README.md)) extend the synthetic triangulation tests with copy-chain hitting-set analysis (`errata.py`), a non-destructive review flagger (`guard.py`), and review-queue prioritization (`priority.py`, `world.py`, `score.py`) across regular shifts, frequent reprints, and desk swaps. All 31 offline tests use only the standard library:
+
+```sh
+python3 -IB -m unittest discover -s experiments/proof_desk -p "test_*.py" -v
+```
